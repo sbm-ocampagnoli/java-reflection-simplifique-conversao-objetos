@@ -1,4 +1,4 @@
-package br.com.alura.reflection.examples;
+package br.com.alura.reflection;
 
 public class PessoaDTO {
 
